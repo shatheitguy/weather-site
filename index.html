@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather for Android</title>
+<meta name="description" content="A calm Android weather app with a realistic animated sky, a window view, an hourly timeline you can scrub, a Qibla compass and widgets.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --bg:#05070c; --fg:#f2f4f8; --dim:#9aa3b5; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.1); --accent:#7cb8ff; }
+  * { box-sizing:border-box; margin:0; }
+  body { font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--fg); background:var(--bg); }
+  .sky { background:linear-gradient(180deg,#1d3f7a 0%,#2a5ea8 35%,#0b1630 75%,var(--bg) 100%); padding:72px 20px 40px; text-align:center; position:relative; overflow:hidden; }
+  .sun { position:absolute; top:-60px; right:-40px; width:260px; height:260px; border-radius:50%; background:radial-gradient(circle,#fff 0 28%,rgba(255,240,200,.45) 40%,transparent 70%); }
+  .sky img.icon { width:88px; height:88px; border-radius:22px; box-shadow:0 10px 30px rgba(0,0,0,.35); position:relative; }
+  h1 { font-size:clamp(40px,8vw,64px); font-weight:300; letter-spacing:-1px; margin-top:18px; position:relative; }
+  .lead { color:#d8e2f4; max-width:560px; margin:10px auto 28px; font-size:19px; position:relative; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:#fff; color:#0b1630; font-weight:600; text-decoration:none; padding:14px 26px; border-radius:999px; position:relative; }
+  .btn:hover { background:#e8f0ff; }
+  .sub { color:#b9c6dd; font-size:14px; margin-top:12px; position:relative; }
+  .sub a { color:inherit; }
+  .shots { display:flex; gap:20px; justify-content:center; padding:40px 20px 20px; flex-wrap:wrap; }
+  .shots figure { width:240px; }
+  .shots img { width:100%; border-radius:26px; border:1px solid var(--line); display:block; box-shadow:0 20px 50px rgba(0,0,0,.5); }
+  .shots figcaption { color:var(--dim); font-size:14px; text-align:center; margin-top:10px; }
+  .wrap { max-width:960px; margin:0 auto; padding:30px 20px 60px; }
+  h2 { font-size:28px; font-weight:500; margin:30px 0 18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:20px; }
+  .card h3 { font-size:17px; font-weight:600; margin-bottom:6px; }
+  .card p { color:var(--dim); font-size:15px; }
+  ol { color:var(--dim); padding-left:20px; }
+  ol li { margin:6px 0; }
+  footer { border-top:1px solid var(--line); color:var(--dim); font-size:13px; text-align:center; padding:26px 20px 40px; }
+  footer a, .wrap a { color:var(--accent); }
+</style>
+</head>
+<body>
+  <header class="sky">
+    <div class="sun"></div>
+    <img class="icon" src="img/icon.png" alt="Weather app icon">
+    <h1>Weather</h1>
+    <p class="lead">Look out of the window. A calm Android weather app with a sky that moves with the real sun, rain that runs down the glass, and a forecast you can scrub through.</p>
+    <a class="btn" href="https://github.com/shatheitguy/weather/releases/latest/download/Weather.apk">Download for Android</a>
+    <p class="sub">Free, no ads, no account. Android 7 or newer · <a href="https://github.com/shatheitguy/weather">Source on GitHub</a></p>
+  </header>
+
+  <section class="shots">
+    <figure><img src="img/day.jpg" alt="Sunny afternoon in Dubai with the sun glowing in the corner" loading="lazy"><figcaption>The sky follows the sun</figcaption></figure>
+    <figure><img src="img/night.jpg" alt="Clear night with the moon and stars" loading="lazy"><figcaption>Scrub the timeline to night</figcaption></figure>
+    <figure><img src="img/rain.jpg" alt="Drizzle in Bergen with drops on the glass" loading="lazy"><figcaption>Rain on the window</figcaption></figure>
+  </section>
+
+  <main class="wrap">
+    <h2>What's inside</h2>
+    <div class="grid">
+      <div class="card"><h3>Window view</h3><p>Weather seen through a window: drops that bead and run down the glass, frost in the cold, mist in fog, and a little town outside whose lights come on at night.</p></div>
+      <div class="card"><h3>A real sky</h3><p>The sun and moon rise and set on their real times, with golden light at dawn and dusk, drifting clouds, rain, snow and lightning.</p></div>
+      <div class="card"><h3>Scrub the hours</h3><p>Drag the hourly forecast and the whole sky changes to that hour, with its temperature and conditions.</p></div>
+      <div class="card"><h3>Qibla compass</h3><p>Tilt-compensated compass with its own figure-8 calibration and a warning when something nearby disturbs it.</p></div>
+      <div class="card"><h3>Widgets</h3><p>Home-screen widgets with the current weather and the day ahead.</p></div>
+      <div class="card"><h3>Find small places</h3><p>Search any city, and small towns and villages too, with OpenStreetMap as a fallback.</p></div>
+      <div class="card"><h3>Details that matter</h3><p>10-day forecast, air quality, UV, wind, rain chance, sunrise and sunset, and weather alerts.</p></div>
+      <div class="card"><h3>Light and pure black</h3><p>Light mode, a true-black dark mode for OLED screens, and your Material You colour.</p></div>
+    </div>
+
+    <h2>Install</h2>
+    <ol>
+      <li>Tap <a href="https://github.com/shatheitguy/weather/releases/latest/download/Weather.apk">Download for Android</a> on your phone.</li>
+      <li>Open the downloaded <b>Weather.apk</b>. If asked, allow your browser to install apps.</li>
+      <li>Open Weather and allow location for your local forecast. The app checks for updates itself.</li>
+    </ol>
+  </main>
+
+  <footer>
+    Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Some places © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.<br>
+    Made by <a href="https://github.com/shatheitguy">Sharqan Ahamed</a>.
+  </footer>
+</body>
+</html>
